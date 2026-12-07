@@ -1,0 +1,17 @@
+# Sorties de compilation
+/build/
+/dist/
+*.exe
+*.o
+*.obj
+*.res.o
+*.pdb
+*.ilk
+*.log
+
+# Etat local de Freebuff (project-id ne doit pas etre commite)
+.freebuff/
+
+# Divers Windows
+Thumbs.db
+desktop.ini

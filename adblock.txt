@@ -1,0 +1,15 @@
+# ChatDesk - liste de blocage optionnelle
+#
+# Une regle par ligne :
+#   doubleclick.net          -> bloque ce domaine et ses sous-domaines
+#   /ads/                    -> bloque toute URL contenant /ads/
+#   ||ads.example.com^       -> syntaxe adblock simplifiee
+#
+# Les lignes vides et celles commencant par #, ; ou ! sont ignorees.
+# Le service configure dans config.ini n'est jamais bloque.
+#
+# Exemples (deja presents dans la liste interne) :
+# doubleclick.net
+# googlesyndication.com
+# google-analytics.com
+# /ads/
